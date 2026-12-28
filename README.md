@@ -49,3 +49,7 @@ What I did
 Since no department was given about where this employee worked, I searched for the user using the Find Users, Contacts, and Groups window. The users account was found and all I had to do was right click the account and press Disable Account(not deleted).
 
 <img width="998" height="633" alt="offboard_employee1" src="https://github.com/user-attachments/assets/ad44c176-b248-40e0-8273-9c83e2f36047" />
+
+You can tell the user has been disabled based on the small down arrow next to the icon.
+
+<img width="992" height="637" alt="offboard_employee2" src="https://github.com/user-attachments/assets/0f1ee9a0-a21b-4be0-819b-1d94a2c8d702" />
