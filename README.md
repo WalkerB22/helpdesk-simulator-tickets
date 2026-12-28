@@ -38,6 +38,14 @@ Found the user under the Finance OU right and clicked reset password. I then set
  
 In this scenario, I would verify the person’s identity before resetting the password. After the temp password was made by either going in person or on the call. I would never reply in an email a temp password.
 
+# Ticket 3
 
+### Offboard a departed employee (disable, not delete)
 
+An employee named Gary Nemec walked out of the job and HR wants his access shutdown. The assignment is to disable the account (not delete) to keep the audit trail.
 
+What I did
+
+Since no department was given about where this employee worked, I searched for the user using the Find Users, Contacts, and Groups window. The users account was found and all I had to do was right click the account and press Disable Account(not deleted).
+
+<img width="998" height="633" alt="offboard_employee1" src="https://github.com/user-attachments/assets/ad44c176-b248-40e0-8273-9c83e2f36047" />
